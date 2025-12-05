@@ -1,0 +1,19 @@
+{
+    "name": "RarHar Fotoğraf Portföyü",
+    "short_name": "RarHar",
+    "description": "Rahman'ın manzara, portre ve sokak fotoğrafçılığı portföyü.",
+    "start_url": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#0d0d0d",
+    "theme_color": "#0d0d0d",
+    "icons": [
+        {
+            "src": "/icon_512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
+
